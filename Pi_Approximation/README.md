@@ -12,12 +12,10 @@ This program asks the user for an error tolerance. Then the program prints pi ap
 
 ## What I learned
 - How to use while loops with math included
-
-
+- How to turn inputs into floats
 
 ## Future Improvements
-- ...
-
+- Use more digits of pi
 
 ## Author
 Created by Logan Schrock as part of my Computer Science I coursework.
